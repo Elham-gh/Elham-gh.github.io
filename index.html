@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elham Ghelichkhan</title>
+<meta name="claude:search" content="Personal academic website of a Ph.D. researcher in explainable generative AI and vision-language models for medical imaging. A home page with a portrait, contact links and a research statement, with separate pages for research projects with citations and figures, and skills listing models, tasks, explainability methods, data modalities and tools, switched from the top menu. Styled in clean white with a clinical teal accent; also known as a researcher portfolio or academic homepage.">
+<meta name="description" content="Elham Ghelichkhan — Ph.D. candidate at the SCI Institute, University of Utah, building diffusion models, vision-language models and explainable AI for medical imaging.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#14211F;--mute:#4b5b59;--panel:#EEF5F4;--line:#d7e5e3;--blue:#0E7C7B;--deep:#0b3534;--mag:#0E7C7B;--ice:#5fd0cb;--magt:#0b6665}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:900;letter-spacing:-.01em}
+h3{font-size:24px;font-weight:700}
+a{color:inherit}
+p{margin:0 0 1em}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--mute);max-width:62ch}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
+nav .me{font:700 18px "Red Hat Display",sans-serif;text-decoration:none;white-space:nowrap}
+nav .me b{color:var(--blue)}
+nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;color:var(--mute)}
+nav .links a:hover,nav .links a:focus-visible{background:var(--panel);color:var(--ink);outline:none}
+nav .links a[aria-current=page]{background:var(--blue);color:#fff;font-weight:700}
+[data-v]{display:none}[data-v].on{display:block}
+.hero.on{display:block}
+main{min-height:calc(100vh - 130px)}
+@media(max-width:640px){nav .me{display:none}nav .links{margin-left:0}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#home">Elham Ghelichkhan<b>.</b></a>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Skills</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero.on{display:block}
+.hero .wrap{width:100%}
+.hero{padding-top:clamp(28px,3.5vw,48px)!important;padding-bottom:clamp(40px,5vw,72px);background:var(--bg);color:var(--ink);padding-top:clamp(40px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);align-items:start!important;gap:28px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 14px 6px 10px;font-size:14px;color:var(--mute);margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#0E7C7B;box-shadow:0 0 0 4px #0E7C7B33;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #0E7C7B11}}
+.id{display:flex;align-items:center;gap:16px}
+.me-pic{flex:none;width:clamp(150px,15vw,210px);height:auto;aspect-ratio:4/5;border-radius:14px;object-fit:cover;box-shadow:0 18px 36px -18px #0b353466}
+@media(max-width:520px){.id{flex-direction:column;align-items:flex-start}}
+.hero h1{font-size:clamp(38px,4.2vw,58px);font-weight:900;letter-spacing:-.02em}
+.hero .role{font:500 clamp(19px,1.9vw,24px)/1.3 "Red Hat Display",sans-serif;color:var(--magt);margin:12px 0 0}
+.hero .pitch{margin-top:0}
+.full{border-top:1px solid var(--line);padding-top:clamp(22px,3vw,34px)}
+.id .ctas.side{margin:0 0 0 auto;flex-direction:column;align-self:center;min-width:210px}
+.id .ctas.side .btn{justify-content:center}
+@media(max-width:900px){.id{flex-wrap:wrap}.id .ctas.side{margin:8px 0 0;flex-direction:row;min-width:0;width:100%}}
+.hero .full p.pitch{max-width:none;font-size:18px;line-height:1.65}
+.aff.top{margin-top:12px;font-size:16px}
+.hero .role.area{margin:0 0 12px;color:#000}
+.hero .role b{font-weight:700;color:var(--ink)}
+.aff.deg{margin-top:4px}
+.aff.mail2{margin-top:8px;color:var(--ink);font-weight:600}
+.aff{margin:10px 0 0;font-size:15px;line-height:1.45;color:var(--mute)}
+.aff a{color:var(--magt);text-decoration:none;font-weight:600}
+.aff a:hover{text-decoration:underline}
+.hero .role span{color:#fff;border-bottom:3px solid var(--mag)}
+.hero p.pitch{color:var(--mute);font-size:18px;max-width:56ch}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:10px;font:700 15px "Red Hat Text",sans-serif;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:var(--bg);transition:transform .15s,background .15s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--blue);outline:none}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.main:hover{background:#0b6665}
+.btn svg{width:18px;height:18px}
+.mail{margin-top:14px;font-size:14px;color:var(--mute)}
+/* hero picture */
+.mm{margin:0}
+.xai{display:block;width:100%;height:auto;overflow:visible}
+.xai .pulse{stroke-dashoffset:0;animation:flow 3.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-414}}
+/* figure */
+.film{background:#141a1a;border-radius:18px;padding:14px;box-shadow:0 24px 60px -30px #0008}
+.shot{position:relative}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:10px;background:#111}
+.lab{position:absolute;left:10px;top:10px;background:#141a1ad9;color:#fff;font:700 14px "Red Hat Text",sans-serif;padding:6px 10px;border-radius:7px}
+.scale{display:flex;align-items:center;gap:8px;font-size:13px;color:#b9c7c5;margin:10px 4px 0}
+.scale i{flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#0000ff,#fff,#ff0000)}
+.tabs{display:flex;gap:6px;margin-top:10px;background:#222b2a;border-radius:12px;padding:5px}
+.tabs.v{flex-wrap:wrap}
+.tabs.v button{flex:1 1 auto}
+.tabs button{flex:1;min-height:44px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:#b9c7c5;font:600 14px "Red Hat Text",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--blue)}
+.tabs button:focus-visible{outline:2px solid var(--ice)}
+.cap{font-size:14px;color:#b9c7c5;margin:12px 4px 0;min-height:4.5em}
+</style>
+<main>
+<header class="hero band" id="top" data-v="home">
+  <div class="wrap">
+    <div>
+      <div class="status"><i></i>Ph.D. expected 2027 · Seeking research scientist and postdoctoral roles</div>
+      <div class="id">
+        <img class="me-pic" src="img/portrait.jpg" width="560" height="700" alt="Portrait of Elham Ghelichkhan">
+        <div>
+          <h1>Elham Ghelichkhan</h1>
+          <p class="aff top">Ph.D. Candidate, Scientific Computing and Imaging (SCI) Institute, University of Utah</p>
+          <p class="aff deg">M.Sc., Computer Science (Image Analysis), University of Utah<br>M.Sc., Artificial Intelligence, Sharif University of Technology<br>B.Sc., Applied Mathematics, Iran University of Science and Technology</p>
+          <p class="aff mail2">elham@sci.utah.edu</p>
+        </div>
+        <div class="ctas side">
+        <a class="btn main" href="https://scholar.google.com/citations?user=kN6s1S4AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-7 9.2v4L12 20l7-3.8v-4L12 16l-7-3.8z"/></svg>Google Scholar</a>
+        <a class="btn" href="https://www.linkedin.com/in/elhamghelichkhan/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      </div>
+
+
+    </div>
+
+    
+    <div class="full">
+      <p class="role area">Research area: Explainable, multimodal AI for medical image analysis</p>
+      <p class="pitch">My research focuses on clinically grounded explainability in medical AI. I use expert gaze patterns and annotations as clinical baselines for evaluating model outputs, including predictions, explanations, and counterfactual explanations. These baselines capture complementary aspects of clinical expertise: where clinicians direct their attention and which image features they identify as relevant. My goal is to make model behavior easier to interpret by connecting its outputs to the visual evidence clinicians use in practice.</p>
+
+    </div>
+  </div>
+</header>
+
+
+
+<style>
+#research .wrap{max-width:1040px}
+.stmt{font-size:clamp(18px,1.6vw,20px);line-height:1.65;color:var(--ink);margin:18px 0 0;max-width:none}
+.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:30px 0 0;padding:0;list-style:none}
+@media(max-width:1000px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.themes{grid-template-columns:minmax(0,1fr)}}
+.themes li{border-top:2px solid var(--blue);padding-top:12px}
+.themes b{display:block;font:700 17px "Red Hat Display",sans-serif;margin-bottom:4px}
+.themes span{color:var(--mute);font-size:15px;line-height:1.5}
+.proj{margin-top:clamp(44px,6vw,72px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.proj h3{font-size:clamp(22px,2.4vw,28px);line-height:1.2;margin:0}
+.venue{display:inline-block;margin:0 0 10px;font-size:13px;font-weight:700;color:var(--magt);background:var(--panel);border-radius:6px;padding:3px 9px}
+.cite{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.cite li{font-size:15px;line-height:1.5;color:var(--mute);padding-left:14px;border-left:2px solid var(--line)}
+.cite b{color:var(--ink)}
+a.pt{color:var(--ink)!important;font-weight:400!important;white-space:normal!important;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+a.pt:hover{text-decoration-color:var(--blue)}
+.cite i{color:var(--ink)}
+.cite a{color:var(--magt);font-weight:600;text-decoration:none;white-space:nowrap}
+.cite a:hover{text-decoration:underline}
+.meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:18px 0 0;font-size:15px}
+.meta dt{font-weight:700;color:var(--ink)}
+.meta dd{margin:0;color:var(--mute)}
+.sum b{color:var(--ink)}
+.sum{margin:16px 0 0;font-size:16.5px;line-height:1.7;color:var(--ink)}
+.fig{max-width:720px;margin:22px auto 0;border:1px solid var(--line);border-radius:12px;padding:clamp(8px,1.5vw,16px);background:#fff}
+.fig img{display:block;width:100%;height:auto}
+.fig figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.other{margin-top:clamp(44px,6vw,72px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.other h3{font-size:22px;margin:0 0 14px}
+.other table{width:100%;border-collapse:collapse;font-size:15px}
+.other th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--line);padding:8px 10px 8px 0}
+.other td{vertical-align:top;border-bottom:1px solid var(--line);padding:10px 10px 10px 0;color:var(--mute)}
+.other td b{color:var(--ink)}
+.other td a{color:var(--magt);font-weight:600;text-decoration:none}
+</style>
+<section class="band" id="research" data-v="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="stmt">I develop and evaluate explainable AI methods for medical image analysis, with a focus on radiology and histopathology. My work examines whether a model's outputs and explainability maps agree with the evidence clinicians use, and measures this agreement against experts' eye-tracking data and annotations. Methodologically, I work with diffusion models, vision-language models and intrinsically interpretable models and workflows.</p>
+    <ul class="themes">
+      <li><b>Clinically grounded evaluation</b><span>Expert gaze and annotations as clinical baselines for predictions and explanations.</span></li>
+      <li><b>Generative models</b><span>Generating healthy counterfactuals of medical images and analyzing the differences as explanations of pathology.</span></li>
+      <li><b>Multimodal grounding</b><span>Inspecting how textual information improves abnormality localization and alignment with experts' regions of interest.</span></li>
+      <li><b>Pathologist-guided segmentation and cancer grading</b><span>A framework that mimics pathologists' diagnostic workflow to detect and grade prostate cancer.</span></li>
+    </ul>
+
+    <article class="proj">
+      <span class="venue">Chest radiography · 2026</span>
+      <h3>Diffusion-based counterfactual explanations for chest radiograph classification</h3>
+      <ul class="cite">
+        <li><b>E. Ghelichkhan</b>, T. Tasdizen. <i>Suppress, Classify, Explain: Diffusion-Based Counterfactual Generation for Explainable Chest X-ray Analysis.</i> International Conference on Medical Imaging and Computer-Aided Diagnosis (MICAD), 2026. Oral presentation. To appear.</li>
+      </ul>
+      <dl class="meta">
+        <dt>Tasks</dt><dd>Counterfactual generation, synthetic data augmentation, and pathology-versus-normal classification of chest radiographs (MIMIC-CXR)</dd>
+        <dt>Explainability</dt><dd>Diffusion-based counterfactuals (healthy projections), residual maps, intrinsically interpretable classifiers, grid-level feature importance</dd>
+      </dl>
+      <p class="sum"><b>Abstract.</b> The increasing integration of deep learning models in chest X-ray interpretation is hindered by their inherent black-box nature, which undermines clinician trust. We propose a diffusion-based framework for counterfactual evaluation and explainability that synthesizes a healthy projection of a radiograph by suppressing pathology-related evidence. The perturbation between the original image and its healthy projection is treated as a pathology residual representation, capturing the image-space changes induced by pathology suppression. We then use a compact representation of residuals as input to shallow and tree-based binary classifiers to test whether pathology-specific signal remains recoverable in a low-capacity setting. Unlike conventional post-hoc explainability methods applied to high-capacity predictors, this design directly yields interpretable grid-level importance maps. Although the proposed setting is intentionally low-capacity and not optimized for maximal classification performance, the best residual-model pair achieved average AUROC scores of 84.50 and 75.97 on a random subset of the official MIMIC-CXR validation split and on the official MIMIC-CXR test split, respectively, suggesting that the residuals preserve pathology-specific signal.</p>
+      <figure class="fig"><img src="img/sce.webp" width="1600" height="1021" loading="lazy" alt="Pipeline: Stable Diffusion fine-tuning, pathology suppression to a healthy projection, residual representation, and pathology-specific binary classification"><figcaption>(A) Diffusion model fine-tuning, (B) pathology suppression, (C) residual representation, (D) pathology-specific binary classification with interpretable models.</figcaption></figure>
+    </article>
+
+    <article class="proj">
+      <span class="venue">Chest radiography · 2025</span>
+      <h3>Text-guided abnormality localization with eye-tracking-based explainability evaluation</h3>
+      <ul class="cite">
+        <li><b>E. Ghelichkhan</b>, T. Tasdizen. <i>A Comparison of Object Detection and Phrase Grounding Models in Chest X-Ray Abnormality Localization Using Eye-Tracking Data.</i> IEEE International Symposium on Biomedical Imaging (ISBI), 2025. Oral presentation. <a href="https://doi.org/10.1109/ISBI60581.2025.10981290" target="_blank" rel="noopener">Paper</a> · Dataset: <a href="https://physionet.org/content/latte-cxr/" target="_blank" rel="noopener">LATTE-CXR on PhysioNet</a></li>
+      </ul>
+      <dl class="meta">
+        <dt>Tasks</dt><dd>Abnormality localization in chest radiographs: object detection and phrase grounding</dd>
+        <dt>Explainability</dt><dd>Reference regions derived from radiologist eye-tracking, Containment Ratio metric</dd>
+      </dl>
+      <p class="sum">Object detection localizes abnormalities from class labels, whereas phrase grounding localizes them from free-text report sentences. I compared the two approaches to quantify whether report text improves both localization and explainability. To establish an explainability baseline, I developed an automatic pipeline that generates image regions for individual report sentences from radiologists' eye-tracking data recorded during report dictation, released as the LATTE-CXR dataset on PhysioNet, and introduced the Containment Ratio to assess model predictions against these gaze-derived regions. The phrase grounding model outperformed object detection in localization (mIoU 0.36 vs. 0.20) and explainability (Containment Ratio 0.48 vs. 0.26), indicating that report text improves chest X-ray abnormality localization.</p>
+      <figure class="fig"><img src="img/latte.webp" width="1600" height="458" loading="lazy" alt="Chest radiograph with colored boxes, each matched to a report sentence of the same color"><figcaption>Sentence-level image regions in LATTE-CXR, generated from radiologist eye-tracking data; each box corresponds to the report sentence of the same color.</figcaption></figure>
+    </article>
+
+    <article class="proj">
+      <span class="venue">Computational pathology · 2024</span>
+      <h3>Pathologist-guided, explainable gland classification in prostate histopathology</h3>
+      <ul class="cite">
+        <li><b>E. Ghelichkhan</b>*, A. Ferrero*, H. Manoochehri, M. M. Ho, D. J. Albertson, B. J. Brintz, T. Tasdizen, R. T. Whitaker, B. S. Knudsen. <i>HistoEM: A Pathologist-Guided and Explainable Workflow Using Histogram Embedding for Gland Classification.</i> Modern Pathology, 37(4):100447, 2024. *Equal contribution. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=10.1016%2Fj.modpat.2024.100447" target="_blank" rel="noopener">Paper</a></li>
+      </ul>
+      <dl class="meta">
+        <dt>Tasks</dt><dd>Prostate gland segmentation, benign-versus-cancer classification and low- versus high-grade classification</dd>
+        <dt>Explainability</dt><dd>Pathologist-guided staged workflow, feature-wise histogram embedding, feature ranking and visualization</dd>
+      </dl>
+      <p class="sum">Many deep learning models for prostate cancer grading classify tiles or pixels and do not follow the gland-level reasoning pathologists use. HistoEM decomposes the analysis into the stages a pathologist follows: gland segmentation, detection of cancerous glands, and grading of cancerous glands as low or high grade. Patch features within each gland are aggregated with feature-wise histograms, a permutation-invariant embedding that lets the classifier focus on cell morphology. For interpretability, learned features are ranked by chi-square histogram distance, and the most discriminative features are visualized on the gland to show the cellular patterns that drive each decision.</p>
+      <figure class="fig"><img src="img/histoem.webp" width="1600" height="983" loading="lazy" alt="HistoEM workflow: gland segmentation, detection of cancer glands with feature-wise histograms, grading of cancerous glands, and visualization of learned features"><figcaption>(A) Gland segmentation, (B) detection of cancer glands with feature-wise histograms, (C) grading of cancerous glands, (D) visualization of learned features.</figcaption></figure>
+    </article>
+
+    <div class="other">
+      <h3>Other publications</h3>
+      <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Year</th><th>Publication</th><th>Venue</th><th>Link</th></tr></thead>
+        <tbody>
+          <tr><td>2025</td><td><b>E. Ghelichkhan</b>, T. Tasdizen. <i>LATTE-CXR: Locally Aligned TexT and imagE, Explainable Dataset for Chest X-Rays</i> (version 1.0.0).</td><td>PhysioNet 2025</td><td><a href="https://physionet.org/content/latte-cxr/1.0.0/" target="_blank" rel="noopener">PhysioNet</a></td></tr>
+          <tr><td>2024</td><td>M. M. Ho, <b>E. Ghelichkhan</b>, Y. Chong, Y. Zhou, B. Knudsen, T. Tasdizen. <i>DISC: Latent Diffusion Models with Self-Distillation from Separated Conditions for Prostate Cancer Grading.</i></td><td>IEEE ISBI 2024; CVPR Workshops 2024</td><td><a href="https://doi.org/10.1109/ISBI56570.2024.10635191" target="_blank" rel="noopener">Paper</a></td></tr>
+          
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;margin-top:30px}
+@media(max-width:1000px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.skills{grid-template-columns:minmax(0,1fr)}}
+.skills h3{font-size:19px;padding-bottom:10px;border-bottom:3px solid var(--blue);margin-bottom:14px}
+:root .skills h3{border-color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;padding:6px 11px;border-radius:8px;background:var(--panel);border:1px solid var(--line)}
+</style>
+<section class="band" id="skills" data-v="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills" id="sk"></div>
+  </div>
+</section>
+
+
+</main>
+<style>footer{background:var(--bg);color:var(--mute);font-size:14px;text-align:center;padding:22px 16px;border-top:1px solid var(--line)}</style>
+<footer>© 2026 Elham Ghelichkhan · Scientific Computing and Imaging Institute, University of Utah</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* pages */
+const views=['home','research','skills'];
+const route=()=>{
+  const h=location.hash.slice(1);const v=views.includes(h)?h:'home';
+  document.querySelectorAll('[data-v]').forEach(e=>e.classList.toggle('on',e.dataset.v===v));
+  document.querySelectorAll('nav .links a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.title=v==='home'?'Elham Ghelichkhan':`${v[0].toUpperCase()+v.slice(1)} · Elham Ghelichkhan`;
+  window.scrollTo(0,0);
+};
+addEventListener('hashchange',route);route();
+
+/* experience */
+const sk=[
+ ['AI models',['Diffusion models (Stable Diffusion, latent diffusion)','Vision-language models (CLIP-based)','Transformers','Convolutional neural networks (CNNs)','Autoencoders','Locally connected networks','Tree-based and linear models']],
+ ['Tasks',['Counterfactual generation','Phrase grounding','Object detection','Classification','Semantic segmentation','Synthetic data augmentation']],
+ ['Explainability and interpretability',['Intrinsically interpretable frameworks','Counterfactual explanations','Explainability evaluation: metrics and baselines','Clinical grounding','Interpretable input representations (low-resolution residual maps)','Grad-CAM']],
+ ['Data modalities',['Image','Whole slide images (WSI)','Text','Eye-tracking data','RGB-D']],
+ ['Tools',['Python','R','MATLAB','PyTorch','PyTorch Lightning','Hugging Face','scikit-learn','OpenCV','ANTs','OpenSlide','QuPath','Git and GitHub','Linux','GPU computing']]];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
